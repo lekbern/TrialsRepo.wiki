@@ -1,4 +1,4 @@
-Welcome to the TrialsRepo wiki!
+Welcome to the TrialsRepo wiki!<br>
 Trials (Examples/Snippets) for:
 Java
 Groovy
